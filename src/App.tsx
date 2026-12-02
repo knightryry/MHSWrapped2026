@@ -1,5 +1,5 @@
-import '../components/Silk.jsx'
 import Silk from '../components/Silk.jsx'
+import SpecularButton from '../components/SpecularButton.jsx'
 import './App.css'
 
 function App() {
@@ -22,6 +22,25 @@ function App() {
         dpr={window.devicePixelRatio}
         style={{}}
       />
+      <section className="app-content" aria-labelledby="app-title">
+        <p className="app-eyebrow" style={{ fontFamily: 'SpotifyMix-Light' }}>MHS Wrapped 2026</p>
+        <h2 id="app-title" style={{ fontFamily: 'SpotifyMix-Light' }}>Coming soon</h2>
+        <div className="app-actions">
+          <SpecularButton
+            style={{ fontFamily: 'SpotifyMix-Light' }}
+            onClick={() => window.location.href = 'https://forms.gle/uGaT3Zis5Jtds48S9'}
+          >
+            Student Form
+          </SpecularButton>
+          <SpecularButton
+            style={{ fontFamily: 'SpotifyMix-Light' }}
+            onClick={() => window.location.href = 'https://forms.gle/S6QsZGUEKYizKQVA9'}
+          >
+            Staff Form
+          </SpecularButton>
+        </div>
+        <p className="hint" style={{ fontFamily: 'SpotifyMix-Light' }}>Closes 12/16/26</p>
+      </section>
     </main>
   )
 }
